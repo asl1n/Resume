@@ -179,6 +179,20 @@
         left: 2px;
       }
 
+      /* ── Projects ── */
+      .proj {
+        margin-bottom: 8px;
+      }
+      .proj-title {
+        font-weight: bold;
+        margin-bottom: 1px;
+      }
+      .proj-title span {
+        font-weight: normal;
+        font-size: 9.5pt;
+        color: #444;
+      }
+
       /* ── Education ── */
       .edu p {
         font-weight: bold;
@@ -221,6 +235,10 @@
         }
         .name {
           font-size: 24pt;
+        }
+        .job,
+        .proj {
+          break-inside: avoid;
         }
         a {
           color: inherit !important;
@@ -289,11 +307,18 @@
       </p>
       <p>
         My biggest project involved managing an enterprise accounting
-        application. I started out writing core features and maintaining the
-        codebase back when it was running on Angular 8. I then took on the task
-        of migrating the entire application up to version 20. Since completing
-        that migration, I have spent most of my time developing, optimizing, and
-        building new features directly in Angular 20.
+        application with POS Module. I started out writing core features and
+        maintaining the codebase back when it was running on Angular 8. I then
+        took on the task of migrating the entire application up to version 20.
+        Since completing that migration, I have spent most of my time
+        developing, optimizing, and building new features directly in Angular
+        20. Furthermore, I have built POS modules on Angular 20 that work
+        offline and sync in real time over WebSockets, with keyboard shortcuts
+        for fully mouse-free operation.
+      </p>
+      <p>
+        Outside of work, I build and ship full-stack AI products with Python and
+        FastAPI, and deploy them with GitHub Actions CI/CD pipelines.
       </p>
 
       <!-- SKILLS -->
@@ -309,10 +334,14 @@
         <div class="sk">React Fundamentals (JSX, Hooks, State)</div>
         <div class="sk">Component driven development</div>
         <div class="sk">Git / Version Control &amp; Gitflow</div>
+        <div class="sk">CI/CD with GitHub Actions</div>
+        <div class="sk">Deployment: Render, InfinityFree</div>
+        <div class="sk">Python, FastAPI (REST APIs)</div>
+        <div class="sk">LLM APIs (Gemini, Claude), RAG chatbots</div>
         <div class="sk">Agile / Scrum Methodologies</div>
         <div class="sk">Web Development: HTML, CSS, JavaScript</div>
         <div class="sk">Photoshop, Figma</div>
-        <div class="sk">PHP and MySQL (Basic)</div>
+        <div class="sk">PHP and MySQL</div>
         <div class="sk">Wordpress Website Designing</div>
       </div>
 
@@ -341,20 +370,20 @@
             calendar.
           </li>
           <li>
-            Built a full POS dashboard with keyboard shortcut support for fully
+            Built a restaurant POS in Angular that works offline and syncs in
+            real time over WebSockets, with keyboard shortcuts for fully
             mouse-free operation.
           </li>
           <li>
-            Prioritized reusable components and priotized reusability over
-            duplication
+            Prioritized reusable components and reusability over duplication.
           </li>
           <li>
             Created Skeleton lazy loader drop down which is reusable and calls
             data as we scroll.
           </li>
           <li>
-            Familarity with Accounting, Bidding, Vehicle management, CMS
-            Projects
+            Familiarity with Accounting, Bidding, Vehicle management, CMS
+            Projects.
           </li>
         </ul>
       </div>
@@ -381,6 +410,94 @@
           </li>
           <li>Grasped basic ideas of php and mysql.</li>
         </ul>
+      </div>
+
+      <!-- PROJECTS -->
+      <div class="sec-head">
+        <hr class="sec-line" />
+        <span class="sec-title">Projects</span>
+        <hr class="sec-line" />
+      </div>
+
+      <div class="proj">
+        <p class="proj-title">
+          Portfolio Website
+          <span>(HTML, CSS, JavaScript)</span>
+        </p>
+        <ul class="buls">
+          <li>
+            Personal portfolio showcasing all my projects across Angular, React,
+            Next.js, Python, PHP and Figma.
+          </li>
+        </ul>
+        <a
+          class="blue"
+          href="https://asl1n.github.io/Portfolio/"
+          target="_blank"
+          >asl1n.github.io/Portfolio</a
+        >
+      </div>
+
+      <div class="proj">
+        <p class="proj-title">
+          Aslin Store – Online Store
+          <span>(PHP, MySQL)</span>
+        </p>
+        <ul class="buls">
+          <li>
+            Dynamic SEO-friendly store with a custom CMS and contact messages
+            admin. Deployed on InfinityFree with a GitHub Actions CI/CD
+            pipeline.
+          </li>
+        </ul>
+        <a class="blue" href="https://aslin-store.free.nf/" target="_blank"
+          >aslin-store.free.nf</a
+        >
+      </div>
+
+      <div class="proj">
+        <p class="proj-title">
+          DocBot – RAG Chatbot Platform
+          <span>(Python, FastAPI, Gemini, SQLite/Postgres)</span>
+        </p>
+        <ul class="buls">
+          <li>
+            Upload a company's PDFs and get a one-line script that adds a chat
+            bubble answering from those documents to any website. Supports many
+            companies, admin dashboard and daily usage limits.
+          </li>
+          <li>Automated tests and GitHub Actions CI/CD, deployed on Render.</li>
+        </ul>
+        <a
+          class="blue"
+          href="https://docbot-bcn1.onrender.com/demo?company=c_671f0b3f63f1"
+          target="_blank"
+          >docbot-bcn1.onrender.com/demo</a
+        >
+      </div>
+
+      <div class="proj" style="margin-bottom: 0">
+        <p class="proj-title">
+          Resume Matcher
+          <span>(Python, FastAPI, Gemini / Claude APIs)</span>
+        </p>
+        <ul class="buls">
+          <li>
+            Compares a resume (text, PDF or image) with a job description and
+            returns a fit score, skill gaps and bullet rewrites. Free demo or
+            bring-your-own API key, with rate limiting.
+          </li>
+          <li>
+            GitHub Actions CI/CD runs tests then auto-deploys to Render on every
+            push.
+          </li>
+        </ul>
+        <a
+          class="blue"
+          href="https://resume-matcher-yd9k.onrender.com/"
+          target="_blank"
+          >resume-matcher-yd9k.onrender.com</a
+        >
       </div>
 
       <!-- EDUCATION -->
@@ -415,22 +532,6 @@
       >
         https://www.credly.com/badges/dc57944b-3065-4a5d-ae16-bd62bc560482/linked_in?t=ru37bb
       </a>
-
-      <!-- PROJECT -->
-      <div class="sec-head">
-        <hr class="sec-line" />
-        <span class="sec-title">Project</span>
-        <hr class="sec-line" />
-      </div>
-      <p style="font-weight: bold; margin-bottom: 2px">Portfolio (self)</p>
-      <p>
-        I've crafted a personal portfolio website to showcase my skills and
-        creativity. This platform displays all my projects, providing a glimpse
-        into my work in React, JavaScript, and front-end development.
-      </p>
-      <a class="blue" href="https://asl1n.github.io/Portfolio/" target="_blank"
-        >https://asl1n.github.io/Portfolio/</a
-      >
     </div>
   </body>
 </html>
